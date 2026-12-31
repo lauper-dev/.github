@@ -7,7 +7,7 @@
 
 Je m’appelle Simon Lauper et je termine ma formation d’informaticien CFC au CEFF, dans le canton de Berne. Je conçois l’écran, j’écris l’API et je mets le tout en ligne moi-même. Le code public est ici.
 
-**[lauper-dev.ch](https://lauper-dev.ch)** &nbsp;·&nbsp; **[Ouvrir Ticketing](https://ticket.lauper-dev.ch)** &nbsp;·&nbsp; **[Ouvrir le Pokédex](https://lauper-dev.ch/pokemon)** &nbsp;·&nbsp; **[M’écrire](mailto:simon.lauper@lauper-dev.ch)**
+**[lauper-dev.ch](https://lauper-dev.ch)** &nbsp;·&nbsp; **[Ouvrir le Pokédex](https://lauper-dev.ch/pokemon)** &nbsp;·&nbsp; **[M’écrire](mailto:simon.lauper@lauper-dev.ch)**
 
 ## Une requête, c’est un tour de circuit
 
@@ -91,23 +91,9 @@ En ce moment, pour l’API puis pour le client :
 
 </details>
 
-## Deux applications en piste
+## En piste : le Pokédex
 
-### [Ticketing](https://ticket.lauper-dev.ch)
-
-Une application de support : on ouvre un ticket, on suit son statut en temps réel et on retrouve tout l’historique. La double authentification est obligatoire et les mots de passe sont hachés avec argon2id. Un compte est nécessaire pour y entrer.
-
-<details>
-<summary>Voir l’écran de connexion</summary>
-<br>
-
-<a href="https://ticket.lauper-dev.ch"><img src="https://raw.githubusercontent.com/lauper-dev/.github/main/profile/images/ticketing.webp" width="100%" alt="Ticketing : l’écran de connexion, avec l’aperçu d’un ticket en cours de traitement."></a>
-
-</details>
-
-### [Pokédex](https://lauper-dev.ch/pokemon)
-
-1025 Pokémon à parcourir, un filtre par type et une fiche détaillée pour chacun, servis par ma propre API REST.
+**[Ouvrir l’application](https://lauper-dev.ch/pokemon)** : 1025 Pokémon à parcourir, un filtre par type et une fiche détaillée pour chacun, servis par ma propre API REST.
 
 Code public : [client Flutter](https://github.com/lauper-dev/pokemon-client) et [API Node.js](https://github.com/lauper-dev/pokemon_api)
 
